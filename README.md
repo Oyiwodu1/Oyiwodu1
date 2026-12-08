@@ -2,7 +2,7 @@
 
 ### Python Developer | Aspiring AI Engineer | Computer Science
 
-I'm a Computer Science student/graduate building my journey in software development and Artificial Intelligence.
+I'm a Computer Science graduate building practical solutions through software development and exploring the possibilities of Artificial Intelligence.
 
 I enjoy turning ideas into practical applications, solving problems with Python, and exploring how intelligent systems can improve everyday experiences.
 
