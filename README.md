@@ -23,22 +23,25 @@ Currently focused on strengthening my Python development skills, learning Machin
 
 ## 🛠️ Technologies & Tools
 
-**Programming Languages**
-
+### Programming Languages
 - Python
 - HTML
 - CSS
 - JavaScript
 
-**Frameworks & Development**
-
+### Frameworks & Development
+- Flask
 - FastAPI
 - Flet
-- Flask
 
-**Databases & Tools**
+### Data & Machine Learning
+- NumPy (Learning)
+- Pandas (Learning)
 
+### Databases
 - SQLite
+
+### Development Tools
 - Git
 - GitHub
 - Visual Studio Code
